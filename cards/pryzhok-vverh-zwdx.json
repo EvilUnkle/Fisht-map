@@ -1,0 +1,32 @@
+{
+  "id": "pryzhok-vverh-zwdx",
+  "type": "Звук",
+  "name": "прыжок вверх",
+  "rarity": "common",
+  "desc": "",
+  "tags": [
+    "звук"
+  ],
+  "abilities": [],
+  "stats": [],
+  "image": "",
+  "gallery": [],
+  "sounds": [
+    {
+      "name": "Snd_Fisht_JumpUp_01",
+      "path": "cards/media/pryzhok-vverh-zwdx/s-1795966965974-1.mp3"
+    }
+  ],
+  "link": "g-surfaces-jump",
+  "snd": {
+    "area": "steps",
+    "loop": "",
+    "volume": "",
+    "row": "Default",
+    "where": "",
+    "mood": "",
+    "ready": false
+  },
+  "created": "2026-11-29T15:42:47.637Z",
+  "updated": "2026-11-29T15:42:47.638Z"
+}
