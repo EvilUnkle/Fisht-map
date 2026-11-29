@@ -15,6 +15,10 @@
     {
       "name": "Snd_Fisht_Landing_hard_01",
       "path": "cards/media/zamena-shagi-prizemlenie-ubi4/s-1795966650894-1.mp3"
+    },
+    {
+      "name": "Snd_Fisht_Landing_hard_02",
+      "path": "cards/media/zamena-shagi-prizemlenie-ubi4/s-1795967822173-1.mp3"
     }
   ],
   "link": "g-surfaces-landhard",
@@ -25,8 +29,8 @@
     "row": "",
     "where": "",
     "mood": "",
-    "ready": false
+    "ready": true
   },
   "created": "2026-11-29T15:37:32.479Z",
-  "updated": "2026-11-29T15:37:32.479Z"
+  "updated": "2026-11-29T15:57:03.878Z"
 }
