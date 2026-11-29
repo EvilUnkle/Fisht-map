@@ -1,0 +1,32 @@
+{
+  "id": "zamena-shagi-prizemlenie-ubi4",
+  "type": "Звук",
+  "name": "Замена: Шаги: приземление",
+  "rarity": "common",
+  "desc": "",
+  "tags": [
+    "звук"
+  ],
+  "abilities": [],
+  "stats": [],
+  "image": "",
+  "gallery": [],
+  "sounds": [
+    {
+      "name": "Snd_Fisht_Landing_hard_01",
+      "path": "cards/media/zamena-shagi-prizemlenie-ubi4/s-1795966650894-1.mp3"
+    }
+  ],
+  "link": "g-surfaces-landhard",
+  "snd": {
+    "area": "steps",
+    "loop": "",
+    "volume": "",
+    "row": "",
+    "where": "",
+    "mood": "",
+    "ready": false
+  },
+  "created": "2026-11-29T15:37:32.479Z",
+  "updated": "2026-11-29T15:37:32.479Z"
+}
