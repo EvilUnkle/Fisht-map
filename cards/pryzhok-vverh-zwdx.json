@@ -13,12 +13,12 @@
   "gallery": [],
   "sounds": [
     {
-      "name": "Snd_Fisht_Jump_Up_01",
-      "path": "cards/media/pryzhok-vverh-zwdx/s-1795967388370-1.wav"
-    },
-    {
       "name": "Snd_Fisht_Jump_Up_02",
       "path": "cards/media/pryzhok-vverh-zwdx/s-1795967388370-2.wav"
+    },
+    {
+      "name": "Snd_Fisht_Jump_Up_03",
+      "path": "cards/media/pryzhok-vverh-zwdx/s-1795967777149-1.wav"
     }
   ],
   "link": "g-surfaces-jump",
@@ -29,8 +29,8 @@
     "row": "Default",
     "where": "",
     "mood": "",
-    "ready": false
+    "ready": true
   },
   "created": "2026-11-29T15:42:47.637Z",
-  "updated": "2026-11-29T15:49:51.798Z"
+  "updated": "2026-11-29T15:56:19.238Z"
 }
