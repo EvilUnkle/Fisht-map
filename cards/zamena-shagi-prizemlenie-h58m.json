@@ -1,7 +1,7 @@
 {
   "id": "zamena-shagi-prizemlenie-h58m",
   "type": "Звук",
-  "name": "Замена: Шаги: приземление",
+  "name": "Замена: Шаги: мягкое приземление",
   "rarity": "common",
   "desc": "Набор звуков приземления Фишта.",
   "tags": [
@@ -17,7 +17,7 @@
       "path": "cards/media/zamena-shagi-prizemlenie-h58m/s-1795966474517-1.mp3"
     }
   ],
-  "link": "g-surfaces-landhard",
+  "link": "g-surfaces-landsoft",
   "snd": {
     "area": "steps",
     "loop": "",
@@ -28,5 +28,5 @@
     "ready": true
   },
   "created": "2026-11-29T15:34:36.393Z",
-  "updated": "2026-11-29T15:34:59.792Z"
+  "updated": "2026-11-29T20:25:27.133Z"
 }
